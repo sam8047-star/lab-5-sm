@@ -25,7 +25,7 @@ public class receiver {
     public static void main(String[] args) throws Exception {
         String key = "sharedsecret";
         String receivedMessage = "Hello from sender";
-        String receivedHmac = "PASTE_SENDER_HMAC_HERE";
+        String receivedHmac = "HELLO WORLD";
 
         String generatedHmac = generateHmac(receivedMessage, key);
 
